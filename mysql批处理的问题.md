@@ -1,1 +1,4 @@
-Welcome to the exeModel wiki!
+MySQL Jdbc驱动在默认情况下会无视executeBatch()语句，把我们期望批量执行的一组sql语句拆散，一条一条地发给MySQL数据库，直接造成较低的性能。
+要想开启jpa的batch操作必须把rewriteBatchedStatements参数置为true
+格式为
+jdbc:mysql://ip:port/db?rewriteBatchedStatements=true
